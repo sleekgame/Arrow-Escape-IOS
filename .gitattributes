@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+/Users/rajdobariya/Downloads/Utsav/in-house/Arrow-Escape/Arrow[[:space:]]Escape[[:space:]]IOS/Assets/Firebase/Plugins/x86_64/FirebaseCppApp-13_17_0.bundle filter=lfs diff=lfs merge=lfs -text
+*.so filter=lfs diff=lfs merge=lfs -text
+*.bundle filter=lfs diff=lfs merge=lfs -text
