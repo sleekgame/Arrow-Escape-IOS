@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: a1dc838c67576374cbdace7adc3b0dce
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 369988
+  packageName: Arrow Puzzle Game - Complete Game Template (1350+ Levels & 350+ Daily
+    Challenge)
+  packageVersion: 2.0
+  assetPath: Assets/ArrowPuzzle/Scripts/UILine/UILine.cs
+  uploadId: 928492

@@ -1,0 +1,391 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ArrowlanguageTable_it
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: it
+  m_SharedData: {fileID: 11400000, guid: b461dec1c58e10a43bc5ef7dc7332a41, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1
+    m_Localized: Livello
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2
+    m_Localized: Tocca una freccia per cancellarla.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3
+    m_Localized: Bacchetta Magica Attiva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4
+    m_Localized: 'Livello
+
+      Completato'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5
+    m_Localized: '<color=#37AF37>Congratulazioni!</color>
+
+      Hai fatto un lavoro
+      fantastico!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6
+    m_Localized: Continuare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7
+    m_Localized: Raccogli x2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8
+    m_Localized: Livello non riuscito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9
+    m_Localized: 'Ops! <color=#FF3B3B>Hai perso</color>
+
+      Non ha funzionato.
+      Riprova?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10
+    m_Localized: Riprova
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11
+    m_Localized: Continua a giocare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12
+    m_Localized: Collocamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13
+    m_Localized: Suono
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14
+    m_Localized: Musica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15
+    m_Localized: Vibrazione
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16
+    m_Localized: Privacy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17
+    m_Localized: Valutaci
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18
+    m_Localized: 'Feedback '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19
+    m_Localized: Versione
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20
+    m_Localized: ' Suggerimento'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21
+    m_Localized: "Mostra una freccia che pu\xF2 essere rimossa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22
+    m_Localized: Gratuito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23
+    m_Localized: Gomma per cancellare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24
+    m_Localized: Cancella la freccia selezionata.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25
+    m_Localized: Bacchetta magica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26
+    m_Localized: Le frecce sfuggono magicamente alla loro presa!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27
+    m_Localized: GRIGLIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28
+    m_Localized: Indica la direzione di ogni freccia!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29
+    m_Localized: Tocca per ricentrare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30
+    m_Localized: 'Lingua '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31
+    m_Localized: "Forse pi\xF9 tardi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32
+    m_Localized: Ti stai divertendo con il gioco?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33
+    m_Localized: Se ti piace il gioco, per favore prenditi un momento per valutarci,
+      ci aiuta davvero molto!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34
+    m_Localized: Tocca una stella per votare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35
+    m_Localized: Usa il suggerimento per trovare la freccia corretta successiva!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36
+    m_Localized: Usa la gomma per cancellare la freccia selezionata!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37
+    m_Localized: Usa la Bacchetta Magica per rimuovere la freccia nella direzione
+      scelta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38
+    m_Localized: Tocca per continuare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39
+    m_Localized: '30 minuti di gioco al giorno
+
+      <color=green>Mantieni il cervello
+      attivo e lucido!</color>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40
+    m_Localized: Ricomincia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41
+    m_Localized: 'Forma
+
+      Puzzle'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42
+    m_Localized: 'Sfida quotidiana
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43
+    m_Localized: Confezione di monete reali
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44
+    m_Localized: 'Guarda un video pubblicitario per guadagnare
+
+      0 monete gratuite'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45
+    m_Localized: Vicino
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46
+    m_Localized: 'Ricompensa :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47
+    m_Localized: Gioco di uscita?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48
+    m_Localized: Sei sicuro di voler uscire dal gioco?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49
+    m_Localized: "S\xCC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50
+    m_Localized: NO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51
+    m_Localized: Monete gratis!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52
+    m_Localized: Sei sicuro?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53
+    m_Localized: 'Se te ne vai ora, perderai
+
+      una vita!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54
+    m_Localized: Partire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55
+    m_Localized: Prossimo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57
+    m_Localized: Casa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58
+    m_Localized: Nessuna vita!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59
+    m_Localized: La prossima vita in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60
+    m_Localized: Ottieni subito +1 vita!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61
+    m_Localized: Aggiungi altre 25 mosse per mantenere la tua serie di vittorie!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62
+    m_Localized: Non adesso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63
+    m_Localized: Rimuovi gli annunci!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64
+    m_Localized: "Stanco delle pubblicit\xE0?\nRimuovi subito le pubblicit\xE0 e
+      goditi un'esperienza di gioco fluida e senza interruzioni."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65
+    m_Localized: 'Se ricominciate ora, perderete
+
+      una vita!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66
+    m_Localized: Tutti i progressi effettuati durante questa partita non verranno
+      salvati. Vuoi uscire?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67
+    m_Localized: Impostazioni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68
+    m_Localized: Condividi il gioco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69
+    m_Localized: Continuare?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70
+    m_Localized: 'Vuoi continuare la partita o iniziarne una nuova?
+
+      Se inizi
+      una nuova partita ora, perderai una vita.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71
+    m_Localized: Giocare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72
+    m_Localized: Valutateci con 5 stelle e mostrateci il vostro apprezzamento.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73
+    m_Localized: Sblocca al livello
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74
+    m_Localized: Non riesco a trovare alcun suggerimento!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75
+    m_Localized: Verifica la connessione di rete!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 76
+    m_Localized: Annuncio non disponibile!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77
+    m_Localized: "L'annuncio con premio non \xE8 ancora pronto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 78
+    m_Localized: Acquisto non riuscito!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79
+    m_Localized: Annunci rimossi con successo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80
+    m_Localized: "Qualcosa \xE8 andato storto!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81
+    m_Localized: Acquisti ripristinati
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82
+    m_Localized: Nessun acquisto da ripristinare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83
+    m_Localized: Non ci sono abbastanza monete!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84
+    m_Localized: 1 vita aggiunta!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85
+    m_Localized: Sfida quotidiana!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d5c83974dd7b16c47bdaa5f8c900a45d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 369988
+  packageName: Arrow Puzzle Game - Complete Game Template (1350+ Levels & 350+ Daily
+    Challenge)
+  packageVersion: 2.0
+  assetPath: Assets/ArrowPuzzle/Prefabs/PopUps/SaveWarning_PopUp.prefab
+  uploadId: 928492

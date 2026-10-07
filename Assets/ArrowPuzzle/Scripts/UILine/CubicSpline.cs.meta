@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: fbf714f43b54346aabd9c03261ef6dee
+timeCreated: 1513279737
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 369988
+  packageName: Arrow Puzzle Game - Complete Game Template (1350+ Levels & 350+ Daily
+    Challenge)
+  packageVersion: 2.0
+  assetPath: Assets/ArrowPuzzle/Scripts/UILine/CubicSpline.cs
+  uploadId: 928492

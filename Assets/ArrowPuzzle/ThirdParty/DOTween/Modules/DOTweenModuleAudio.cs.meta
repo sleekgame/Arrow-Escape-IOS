@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: b766d08851589514b97afb23c6f30a70
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 369988
+  packageName: Arrow Puzzle Game - Complete Game Template (1350+ Levels & 350+ Daily
+    Challenge)
+  packageVersion: 2.0
+  assetPath: Assets/ArrowPuzzle/ThirdParty/DOTween/Modules/DOTweenModuleAudio.cs
+  uploadId: 928492

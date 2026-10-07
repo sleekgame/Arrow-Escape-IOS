@@ -1,0 +1,402 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ArrowlanguageTable_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: b461dec1c58e10a43bc5ef7dc7332a41, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1
+    m_Localized: Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2
+    m_Localized: Tap an arrow to erase it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3
+    m_Localized: Magic Wand Active
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4
+    m_Localized: "Level \nCompleted"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5
+    m_Localized: "<color=#37AF37>Congratulations!</color>\nYou\u2019ve done an amazing
+      job!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7
+    m_Localized: Collect x2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8
+    m_Localized: Level Failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9
+    m_Localized: "Oops! <color=#FF3B3B>You Lose</color>\nThat didn\u2019t work. Try
+      again?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10
+    m_Localized: Retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11
+    m_Localized: Play On
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12
+    m_Localized: Setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13
+    m_Localized: Sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15
+    m_Localized: Vibration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16
+    m_Localized: Privacy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17
+    m_Localized: Rate us
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18
+    m_Localized: 'Feedback '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19
+    m_Localized: Version
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20
+    m_Localized: ' Hint'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21
+    m_Localized: Shows An arrow that can be removed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22
+    m_Localized: Free
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23
+    m_Localized: Eraser
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24
+    m_Localized: Erases any selected arrow.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25
+    m_Localized: MagicWand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26
+    m_Localized: Magically escapes arrows!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27
+    m_Localized: GRID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28
+    m_Localized: Show the direction of every arrow!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29
+    m_Localized: Tap to recenter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30
+    m_Localized: 'Language '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31
+    m_Localized: Maybe Later
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32
+    m_Localized: Enjoing the game?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33
+    m_Localized: if you life game, please take a movement to rate usl its really
+      helps!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34
+    m_Localized: Tap a star to rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35
+    m_Localized: 'Use Hint to find the
+
+      next correct arrow!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36
+    m_Localized: 'Use Eraser to clear a
+
+      selected arrow!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37
+    m_Localized: 'Use MagicWand to remove
+
+      arrow in the chosen direction.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38
+    m_Localized: Tap to continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39
+    m_Localized: '30 Minutes of Play a Day
+
+      <color=green>Keep Your Brain Active
+      & Sharp!</color>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40
+    m_Localized: Restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41
+    m_Localized: 'Shape
+
+      Puzzle'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42
+    m_Localized: 'Daily
+
+      Challenge'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43
+    m_Localized: Royal coin pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44
+    m_Localized: 'Watch an video ad to earn
+
+      free {0} coins'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46
+    m_Localized: 'Reward :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47
+    m_Localized: Exit Game?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48
+    m_Localized: 'Are you sure you want
+
+      to exit game?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49
+    m_Localized: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50
+    m_Localized: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51
+    m_Localized: Free Coins!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52
+    m_Localized: Are You Sure?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53
+    m_Localized: 'If you leave now, you will lose
+
+      a life!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54
+    m_Localized: Leave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57
+    m_Localized: Home
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58
+    m_Localized: No Lives!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59
+    m_Localized: 'Next life in '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60
+    m_Localized: Get +1 life now!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61
+    m_Localized: 'Add 25 more moves to keep
+
+      your win streak!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62
+    m_Localized: Not Now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63
+    m_Localized: Remove Ads!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64
+    m_Localized: 'Tired of ads?
+
+      Remove ads now & enjoy smooth,
+
+      nonstop
+      gameplay.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65
+    m_Localized: 'If you restart now, you will lose
+
+      a life!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66
+    m_Localized: 'All progress made during this
+
+      game will not be saved,
+
+      Do
+      you want to exit?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68
+    m_Localized: Share The Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69
+    m_Localized: Continue?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70
+    m_Localized: "Want to continue the game or\nstart a new one?\nIf you start a
+      new game now, \nyou will lose a life."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72
+    m_Localized: 'Please Rate Us With 5 Stars
+
+      And Show Your Love.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73
+    m_Localized: Unlock at level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74
+    m_Localized: Can't find hint!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75
+    m_Localized: Check Network Connection!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 76
+    m_Localized: Ad Not Available!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77
+    m_Localized: Rewarded ad is not ready yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 78
+    m_Localized: Purchase Failed!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79
+    m_Localized: Ads Removed Successfully.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80
+    m_Localized: Something went wrong!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81
+    m_Localized: Purchases restored
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82
+    m_Localized: No purchases to restore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83
+    m_Localized: Not enough coins!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84
+    m_Localized: 1 Life Added!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85
+    m_Localized: Daily Challenge!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

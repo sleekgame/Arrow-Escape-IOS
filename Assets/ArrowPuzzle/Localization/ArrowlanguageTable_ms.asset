@@ -1,0 +1,396 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ArrowlanguageTable_ms
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: ms
+  m_SharedData: {fileID: 11400000, guid: b461dec1c58e10a43bc5ef7dc7332a41, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1
+    m_Localized: Aras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2
+    m_Localized: Ketik anak panah untuk memadamkannya.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3
+    m_Localized: Tongkat Ajaib Aktif
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4
+    m_Localized: 'Tahap
+
+
+      Selesai'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5
+    m_Localized: '<color=#37AF37>Tahniah!</color>
+
+      Anda telah melakukan kerja
+      yang menakjubkan!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6
+    m_Localized: Teruskan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7
+    m_Localized: Kumpulkan x2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8
+    m_Localized: Tahap Gagal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9
+    m_Localized: 'Alamak! <color=#FF3B3B>Anda Kalah</color>
+
+      Itu tidak berjaya.
+      Cuba lagi?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10
+    m_Localized: Cuba semula
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11
+    m_Localized: Main Teruskan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12
+    m_Localized: Tetapan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13
+    m_Localized: Bunyi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14
+    m_Localized: Muzik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15
+    m_Localized: Getaran
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16
+    m_Localized: Privasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17
+    m_Localized: Nilaikan kami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18
+    m_Localized: Maklum balas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19
+    m_Localized: Versi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20
+    m_Localized: Petunjuk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21
+    m_Localized: Menunjukkan anak panah yang boleh dialih keluar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22
+    m_Localized: Percuma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23
+    m_Localized: Pemadam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24
+    m_Localized: Memadamkan mana-mana anak panah yang dipilih.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25
+    m_Localized: Tongkat Ajaib
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26
+    m_Localized: Anak panah terlepas secara ajaib!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27
+    m_Localized: GRID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28
+    m_Localized: Tunjukkan arah setiap anak panah!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29
+    m_Localized: Ketik untuk memutakhirkan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30
+    m_Localized: Bahasa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31
+    m_Localized: Mungkin Kemudian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32
+    m_Localized: Menikmati permainan ini?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33
+    m_Localized: Jika anda suka permainan hidup, sila ambil sedikit pergerakan untuk
+      menilai kami. Ia sangat membantu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34
+    m_Localized: Ketik bintang untuk menilai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35
+    m_Localized: Gunakan Petunjuk untuk mencari anak panah betul seterusnya!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36
+    m_Localized: Gunakan Pemadam untuk mengosongkan anak panah yang dipilih!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37
+    m_Localized: Gunakan MagicWand untuk mengalih keluar anak panah ke arah yang
+      dipilih.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38
+    m_Localized: Ketik untuk meneruskan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39
+    m_Localized: '30 Minit Bermain Sehari
+
+      <color=green>Kekalkan Otak Anda
+      Aktif & Tajam!</color>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40
+    m_Localized: Mulakan semula
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41
+    m_Localized: 'Bentuk
+
+      Teka-teki'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42
+    m_Localized: Cabaran Harian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43
+    m_Localized: Pek syiling diraja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44
+    m_Localized: Tonton iklan video untuk mendapatkan syiling {0} percuma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45
+    m_Localized: Tutup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46
+    m_Localized: 'Ganjaran:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47
+    m_Localized: Keluar Permainan?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48
+    m_Localized: Adakah anda pasti mahu keluar dari permainan?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49
+    m_Localized: Ya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50
+    m_Localized: Tidak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51
+    m_Localized: Syiling Percuma!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52
+    m_Localized: Adakah Anda Pasti?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53
+    m_Localized: Jika awak pergi sekarang, awak akan kehilangan nyawa!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54
+    m_Localized: Tinggalkan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55
+    m_Localized: Seterusnya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57
+    m_Localized: Laman Utama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58
+    m_Localized: Tiada Nyawa!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59
+    m_Localized: Kehidupan seterusnya dalam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60
+    m_Localized: Dapatkan +1 nyawa sekarang!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61
+    m_Localized: Tambahkan 25 lagi gerakan untuk mengekalkan rentetan kemenangan
+      anda!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62
+    m_Localized: Bukan Sekarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63
+    m_Localized: Alih Keluar Iklan!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64
+    m_Localized: 'Bosan dengan iklan?
+
+      Alih keluar iklan sekarang & nikmati
+      permainan yang lancar dan tanpa henti.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65
+    m_Localized: Jika anda mulakan semula sekarang, anda akan kehilangan nyawa!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66
+    m_Localized: 'Semua kemajuan yang dibuat semasa permainan ini tidak akan disimpan.
+
+      Adakah
+      anda ingin keluar?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67
+    m_Localized: Tetapan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68
+    m_Localized: Kongsi Permainan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69
+    m_Localized: Teruskan?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70
+    m_Localized: 'Ingin meneruskan permainan atau
+
+      memulakan yang baharu?
+
+      Jika
+      anda memulakan permainan baharu sekarang,
+
+      anda akan kehilangan nyawa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71
+    m_Localized: Main
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72
+    m_Localized: 'Sila Nilaikan Kami Dengan 5 Bintang
+
+      Dan Tunjukkan Kasih
+      Sayang Anda.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73
+    m_Localized: Buka kunci pada tahap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74
+    m_Localized: Tidak dapat mencari petunjuk!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75
+    m_Localized: Semak Sambungan Rangkaian!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 76
+    m_Localized: Iklan Tidak Tersedia!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77
+    m_Localized: Iklan ganjaran belum siap lagi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 78
+    m_Localized: Pembelian Gagal!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79
+    m_Localized: Iklan Berjaya Dipadam.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80
+    m_Localized: Ada sesuatu yang tidak kena!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81
+    m_Localized: Pembelian dipulihkan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82
+    m_Localized: Tiada pembelian untuk dipulihkan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83
+    m_Localized: Syiling tak cukup!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84
+    m_Localized: 1 Nyawa Ditambah!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85
+    m_Localized: Cabaran Harian!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

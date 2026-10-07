@@ -1,0 +1,9 @@
+{
+    "remove_ads": {
+        "price": "$4.99",
+        "packName": "Null",
+        "rewards": {
+            "remove_ads": 0
+        }
+    }
+}

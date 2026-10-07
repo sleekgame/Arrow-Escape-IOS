@@ -1,0 +1,373 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ArrowlanguageTable_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: b461dec1c58e10a43bc5ef7dc7332a41, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1
+    m_Localized: Nivel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2
+    m_Localized: Pulsa una flecha para borrarlo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3
+    m_Localized: "Varita m\xE1gica activa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4
+    m_Localized: Nivel completado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5
+    m_Localized: "\xA1Felicidades! \xA1Has hecho un trabajo incre\xEDble!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6
+    m_Localized: Continuar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7
+    m_Localized: Recoger x2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8
+    m_Localized: Nivel fallido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9
+    m_Localized: "\xA1Ups! <color=#FF3B3B>Has perdido</color>\nEso no funcion\xF3.
+      \xBFIntentar de nuevo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10
+    m_Localized: Rever
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11
+    m_Localized: Aprovecharse de
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12
+    m_Localized: "Configuraci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13
+    m_Localized: Sonido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14
+    m_Localized: "M\xFAsica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15
+    m_Localized: "Vibraci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16
+    m_Localized: Privacidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17
+    m_Localized: "Calif\xEDcanos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18
+    m_Localized: 'Comentario '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19
+    m_Localized: "Versi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20
+    m_Localized: ' Pista'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21
+    m_Localized: Muestra una flecha que se puede quitar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22
+    m_Localized: Gratis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23
+    m_Localized: Borrador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24
+    m_Localized: Borra cualquier flecha seleccionada.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25
+    m_Localized: "Varita m\xE1gica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26
+    m_Localized: "\xA1Escapa m\xE1gicamente de las flechas!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27
+    m_Localized: RED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28
+    m_Localized: "\xA1Muestra la direcci\xF3n de cada flecha!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29
+    m_Localized: Toca para recentrar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30
+    m_Localized: 'Idioma '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31
+    m_Localized: "Quiz\xE1s m\xE1s tarde"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32
+    m_Localized: "\xBFDisfrutando del juego?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33
+    m_Localized: "Si te gusta el juego, por favor t\xF3mate un momento para calificarnos,
+      \xA1nos ayuda mucho!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34
+    m_Localized: Toca una estrella para calificar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35
+    m_Localized: "\xA1Usa la pista para encontrar la siguiente flecha correcta!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36
+    m_Localized: "\xA1Usa la herramienta Borrador para eliminar una flecha seleccionada!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37
+    m_Localized: "Usa la varita m\xE1gica para eliminar la flecha en la direcci\xF3n
+      elegida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38
+    m_Localized: Toca para continuar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39
+    m_Localized: "30 minutos de juego al d\xEDa\n<color=green>\xA1Mant\xE9n tu cerebro
+      activo y \xE1gil!</color>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40
+    m_Localized: Reanudar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41
+    m_Localized: 'Forma
+
+      Rompecabezas'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42
+    m_Localized: "Desaf\xEDo diario"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43
+    m_Localized: Paquete de monedas reales
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44
+    m_Localized: Mira un anuncio de video para ganar {0} monedas gratis.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45
+    m_Localized: Cerca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46
+    m_Localized: 'Premio :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47
+    m_Localized: "\xBFSalir del juego?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48
+    m_Localized: "\xBFSeguro que quieres salir del juego?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49
+    m_Localized: "S\xED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50
+    m_Localized: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51
+    m_Localized: "\xA1Monedas gratis!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52
+    m_Localized: "\xBFEst\xE1 seguro?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53
+    m_Localized: "Si te vas ahora, perder\xE1s\n\xA1una vida!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54
+    m_Localized: Dejar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55
+    m_Localized: "Pr\xF3ximo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56
+    m_Localized: "Men\xFA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57
+    m_Localized: Hogar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58
+    m_Localized: "\xA1Sin vidas!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59
+    m_Localized: "La pr\xF3xima vida en"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60
+    m_Localized: "\xA1Consigue una vida extra ahora!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61
+    m_Localized: "\xA1A\xF1ade 25 movimientos m\xE1s para mantener tu racha ganadora!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62
+    m_Localized: Ahora no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63
+    m_Localized: "\xA1Elimina los anuncios!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64
+    m_Localized: "\xBFCansado de los anuncios?\nElimina los anuncios ahora y disfruta
+      de un juego fluido y sin interrupciones."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65
+    m_Localized: "Si reinicias ahora, perder\xE1s\n\xA1una vida!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66
+    m_Localized: "Todo el progreso realizado durante este juego no se guardar\xE1.\n\xBFDeseas
+      salir?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67
+    m_Localized: Ajustes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68
+    m_Localized: Comparte el juego
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69
+    m_Localized: "\xBFContinuar?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70
+    m_Localized: "\xBFQuieres continuar la partida o\nempezar una nueva?\nSi empiezas
+      una nueva partida ahora,\nperder\xE1s una vida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71
+    m_Localized: Jugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72
+    m_Localized: "Por favor, calif\xEDcanos con 5 estrellas y demu\xE9stranos tu
+      apoyo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73
+    m_Localized: Desbloquea en el nivel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74
+    m_Localized: "\xA1No encuentro la pista!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75
+    m_Localized: "\xA1Comprueba la conexi\xF3n de red!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 76
+    m_Localized: "\xA1Anuncio no disponible!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77
+    m_Localized: "El anuncio recompensado a\xFAn no est\xE1 listo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 78
+    m_Localized: "\xA1La compra ha fallado!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 79
+    m_Localized: Anuncios eliminados correctamente.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80
+    m_Localized: "\xA1Algo sali\xF3 mal!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81
+    m_Localized: Compras restauradas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82
+    m_Localized: No hay compras que restaurar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83
+    m_Localized: "\xA1No hay suficientes monedas!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84
+    m_Localized: "\xA11 vida a\xF1adida!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85
+    m_Localized: "\xA1Reto diario!"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,152 @@
+THIRD-PARTY NOTICES
+
+This asset includes third-party software components. 
+Each component is licensed under its respective open-source license as detailed below.
+
+---------------------------------------------------------------------
+
+1. DOTween
+Website: http://dotween.demigiant.com/
+License: MIT License
+Copyright © Demigiant
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------
+
+2. Native Sharing
+License: MIT License
+Source: https://github.com/yasirkula/UnityNativeShare
+Copyright © Yasir Kula
+
+[MIT License text repeated — same as above]
+
+---------------------------------------------------------------------
+
+3. Vibration Master
+License: MIT License
+Source: https://github.com/BenoitFreslon/Vibration
+Copyright © Benoit Freslon
+
+[MIT License text repeated — same as above]
+
+---------------------------------------------------------------------
+
+4. SoftMask
+License: MIT License
+Source: https://github.com/mob-sakai/SoftMaskForUGUI
+Copyright © mob sakai
+
+[MIT License text repeated — same as above]
+
+---------------------------------------------------------------------
+
+5. TextMesh Pro
+
+TextMesh Pro is an official Unity package provided by Unity Technologies 
+and is distributed through the Unity Package Manager. 
+
+No TextMesh Pro source files are redistributed within this asset package. 
+Users must install TextMesh Pro via the Unity Package Manager if required.
+
+TextMesh Pro is subject to Unity’s Terms of Service:
+https://unity.com/legal/terms-of-service
+
+---------------------------------------------------------------------
+
+6. Fonts
+
+Name: Direction
+License: Free For Commercial Use License (FFC)
+Source: https://www.1001fonts.com/direction-font.html
+Copyright © Typographer Mediengestaltung
+Usage: Used in logo design only. The font file is NOT included in this package.
+
+
+Name: Baloo Bhai
+License: SIL Open Font License (OFL) 1.1
+Source: https://www.ffonts.net/Baloo-Bhai.font
+Copyright © Supriya Tembe, Noopur Datye & Ek Type
+Usage: Used in logo design only. The font file is NOT included in this package.
+
+
+Name: Roboto
+License: Apache License, Version 2.0
+Source: https://fonts.google.com/specimen/Roboto
+Copyright © Christian Robertson (Commissioned by Google)
+Usage: Included in this project for UI/text rendering.
+
+---------------------------------------------------------------------
+
+7. Audio
+
+Name: BackgroundMusic (original: Happy Children's Tunes – Kids Piano & Cute Bells)
+License: Pixabay Content License – free for commercial use
+Source: https://pixabay.com/music/happy-childrens-tunes-kids-piano-cute-bells-205809/
+Copyright © Sonican
+
+
+Name: DotAnim (original: Level Up 06)
+License: Pixabay Content License – free for commercial use
+Source: https://pixabay.com/sound-effects/level-up-06-370051/
+Copyright © Universfield
+
+
+Name: GameOver (original: Marimba Lose)
+License: Pixabay Content License – free for commercial use
+Source: https://pixabay.com/sound-effects/film-special-effects-marimba-lose-250960/
+Copyright © Universfield
+
+
+Name: Hammer (original: Large Underwater Explosion)
+License: Pixabay Content License – free for commercial use
+Source: https://pixabay.com/sound-effects/film-special-effects-large-underwater-explosion-190270/
+Copyright © DavidDumaisAudio
+
+
+Name: ArrowSlide (original: sliding paper on table)
+License: Pixabay Content License – free for commercial use
+Source: https://pixabay.com/sound-effects/household-sliding-paper-on-table-7034/
+Copyright © 123jorre456
+
+
+Name: LevelComplete (original: Level Up)
+License: Pixabay Content License – free for commercial use
+Source: https://pixabay.com/sound-effects/film-special-effects-level-up-47165/
+Copyright © qubodup
+
+
+Name: MagicWandMove (original: wind magic (1))
+License: Pixabay Content License – free for commercial use
+Source: https://pixabay.com/sound-effects/film-special-effects-wind-magic-1-378628/
+Copyright © Yodguard
+
+
+Name: MagicWandUsed (original: Sound Effect: Twinkle/Sparkle)
+License: Pixabay Content License – free for commercial use
+Source: https://pixabay.com/sound-effects/film-special-effects-sound-effect-twinklesparkle-115095/
+Copyright © ShidenBeatsMusic
+
+
+License Reference:
+Pixabay Content License: https://pixabay.com/service/license/
+
+---------------------------------------------------------------------
+
+END OF THIRD-PARTY NOTICES

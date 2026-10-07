@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 9a1817bb553014d4c9a665d4fa202202
+timeCreated: 1474899097
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 369988
+  packageName: Arrow Puzzle Game - Complete Game Template (1350+ Levels & 350+ Daily
+    Challenge)
+  packageVersion: 2.0
+  assetPath: Assets/ArrowPuzzle/ThirdParty/Vibration-master/Vibration/Vibration.cs
+  uploadId: 928492

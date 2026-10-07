@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b5c40c46001525440b038c3f546231b5
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 369988
+  packageName: Arrow Puzzle Game - Complete Game Template (1350+ Levels & 350+ Daily
+    Challenge)
+  packageVersion: 2.0
+  assetPath: Assets/ArrowPuzzle/Resources/DailyLevels/DailyLevels_300.json
+  uploadId: 928492

@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 5a7db5c6129adf94f8953f788df8bec5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8770766511176111987
+    second: VFX_Confetti_2_0
+  - first:
+      213: -2013116214199178488
+    second: VFX_Confetti_2_1
+  - first:
+      213: -3841845943320152896
+    second: VFX_Confetti_2_2
+  - first:
+      213: 9031368918512388038
+    second: VFX_Confetti_2_3
+  - first:
+      213: -6270479399411213473
+    second: VFX_Confetti_2_4
+  - first:
+      213: 6378251342043241743
+    second: VFX_Confetti_2_5
+  - first:
+      213: -4112652075871660864
+    second: VFX_Confetti_2_6
+  - first:
+      213: 1167027982342926703
+    second: VFX_Confetti_2_7
+  - first:
+      213: 6034768935596019751
+    second: VFX_Confetti_2_8
+  - first:
+      213: -1097168225182035390
+    second: VFX_Confetti_2_9
+  - first:
+      213: 2429254843523264120
+    second: VFX_Confetti_2_10
+  - first:
+      213: 6876997604957449517
+    second: VFX_Confetti_2_11
+  - first:
+      213: -2918679501772773616
+    second: VFX_Confetti_2_12
+  - first:
+      213: -9063486401990151269
+    second: VFX_Confetti_2_13
+  - first:
+      213: 9192494946812874241
+    second: VFX_Confetti_2_14
+  - first:
+      213: -6126612609090002088
+    second: VFX_Confetti_2_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 65
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX_Confetti_2_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 427
+        width: 116
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88a47dd35af74680800000000000000
+      internalID: -8770766511176111987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_1
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 418
+        width: 112
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b24191879ff04e0800000000000000
+      internalID: -2013116214199178488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_2
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 415
+        width: 106
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c470a238750faac0800000000000000
+      internalID: -3841845943320152896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 417
+        width: 101
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c74f6f5e2ed55d70800000000000000
+      internalID: 9031368918512388038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 295
+        width: 98
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b90ba6538caf8a0800000000000000
+      internalID: -6270479399411213473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_5
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 299
+        width: 98
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d55aa5dc9148850800000000000000
+      internalID: 6378251342043241743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 297
+        width: 99
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c495ec0abcece6c0800000000000000
+      internalID: -4112652075871660864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_7
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 298
+        width: 99
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61bd7a44cd123010800000000000000
+      internalID: 1167027982342926703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_8
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 174
+        width: 98
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72053c39f5ecfb350800000000000000
+      internalID: 6034768935596019751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_9
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 172
+        width: 98
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242dd2fef4316c0f0800000000000000
+      internalID: -1097168225182035390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_10
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 171
+        width: 98
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ee911d86276b120800000000000000
+      internalID: 2429254843523264120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_11
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 166
+        width: 103
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d63b4c2e0007f50800000000000000
+      internalID: 6876997604957449517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 32
+        width: 108
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017ae9bf474ce77d0800000000000000
+      internalID: -2918679501772773616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_13
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 29
+        width: 112
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b933bc64327083280800000000000000
+      internalID: -9063486401990151269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_14
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 31
+        width: 115
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10eca50437d429f70800000000000000
+      internalID: 9192494946812874241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Confetti_2_15
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 37
+        width: 118
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853e2ceca46e9faa0800000000000000
+      internalID: -6126612609090002088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX_Confetti_2_0: -8770766511176111987
+      VFX_Confetti_2_1: -2013116214199178488
+      VFX_Confetti_2_10: 2429254843523264120
+      VFX_Confetti_2_11: 6876997604957449517
+      VFX_Confetti_2_12: -2918679501772773616
+      VFX_Confetti_2_13: -9063486401990151269
+      VFX_Confetti_2_14: 9192494946812874241
+      VFX_Confetti_2_15: -6126612609090002088
+      VFX_Confetti_2_2: -3841845943320152896
+      VFX_Confetti_2_3: 9031368918512388038
+      VFX_Confetti_2_4: -6270479399411213473
+      VFX_Confetti_2_5: 6378251342043241743
+      VFX_Confetti_2_6: -4112652075871660864
+      VFX_Confetti_2_7: 1167027982342926703
+      VFX_Confetti_2_8: 6034768935596019751
+      VFX_Confetti_2_9: -1097168225182035390
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e65241fa80a374114b3f55ed746c04d9
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 369988
+  packageName: Arrow Puzzle Game - Complete Game Template (1350+ Levels & 350+ Daily
+    Challenge)
+  packageVersion: 2.0
+  assetPath: Assets/ArrowPuzzle/ThirdParty/UI Soft Mask/3.2.0/TextMeshPro Support
+    (Unity 6)/Hidden-TMP_SDF-Mobile-SoftMaskable-Unity6.shader
+  uploadId: 928492

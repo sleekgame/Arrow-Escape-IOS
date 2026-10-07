@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f2248d3f7d17fb3468f33bec22c26126
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 369988
+  packageName: Arrow Puzzle Game - Complete Game Template (1350+ Levels & 350+ Daily
+    Challenge)
+  packageVersion: 2.0
+  assetPath: Assets/ArrowPuzzle/Prefabs/LevelGenerator/LevelGenerateArrow.prefab
+  uploadId: 928492
