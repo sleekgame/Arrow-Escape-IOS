@@ -170,7 +170,7 @@ PlayerSettings:
   applicationIdentifier:
     Android: com.sleekgamestudio.arrowescapemaster
     Standalone: com.DefaultCompany.2D-Project
-    iPhone: com.poder.arrows.puzzle.game
+    iPhone: com.sleekgamestudio.arrowescapemaster
   buildNumber:
     Standalone: 0
     VisionOS: 0
@@ -948,7 +948,7 @@ PlayerSettings:
   hmiLoadingImage: {fileID: 0}
   platformRequiresReadableAssets: 0
   virtualTexturingSupportEnabled: 0
-  insecureHttpOption: 0
+  insecureHttpOption: 2
   androidVulkanDenyFilterList: []
   androidVulkanAllowFilterList: []
   androidVulkanDeviceFilterListAsset: {fileID: 0}

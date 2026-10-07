@@ -1,5 +1,5 @@
 using DG.Tweening;
-using MoreMountains.NiceVibrations;
+// using MoreMountains.NiceVibrations;
 using System.Collections;
 using TMPro;
 using UnityEngine;
@@ -75,7 +75,7 @@ namespace ArrowPuzzle
 
             if (SoundManager.IsVibrationOn)
             {
-                MMVibrationManager.Haptic(HapticTypes.Success);
+                // MMVibrationManager.Haptic(HapticTypes.Success);
             }
         }
 

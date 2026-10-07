@@ -1,6 +1,6 @@
 using System.Collections;
 using UnityEngine;
-using Google.Play.AppUpdate;
+// using Google.Play.AppUpdate;
 using Facebook.Unity;
 using Firebase.Analytics;
 using Firebase.Crashlytics;
@@ -8,7 +8,7 @@ using Firebase.Messaging;
 
 public class PluginManager : MonoBehaviour
 {
-    private AppUpdateManager appUpdateManager;
+    // private AppUpdateManager appUpdateManager;
     [SerializeField] bool enableAnalyticsLog = true;
     private bool isInitializing;
 
@@ -108,33 +108,33 @@ public class PluginManager : MonoBehaviour
         }
     }
 
-    void StartUpdate(AppUpdateInfo info)
-    {
-        appUpdateManager.StartUpdate(
-            info,
-            AppUpdateOptions.ImmediateAppUpdateOptions()
-        );
-    }
+    // void StartUpdate(AppUpdateInfo info)
+    // {
+    //     appUpdateManager.StartUpdate(
+    //         info,
+    //         AppUpdateOptions.ImmediateAppUpdateOptions()
+    //     );
+    // }
 
     void CheckForUpdate()
     {
-        var appUpdateInfoOperation = appUpdateManager.GetAppUpdateInfo();
+        // var appUpdateInfoOperation = appUpdateManager.GetAppUpdateInfo();
 
-        appUpdateInfoOperation.Completed += (operation) =>
-        {
-            if (operation.Error != AppUpdateErrorCode.NoError)
-            {
-                Debug.Log("Update check failed: " + operation.Error);
-                return;
-            }
+        // appUpdateInfoOperation.Completed += (operation) =>
+        // {
+        //     if (operation.Error != AppUpdateErrorCode.NoError)
+        //     {
+        //         Debug.Log("Update check failed: " + operation.Error);
+        //         return;
+        //     }
 
-            var appUpdateInfo = operation.GetResult();
+        //     var appUpdateInfo = operation.GetResult();
 
-            if (appUpdateInfo.UpdateAvailability == UpdateAvailability.UpdateAvailable)
-            {
-                StartUpdate(appUpdateInfo);
-            }
-        };
+        //     if (appUpdateInfo.UpdateAvailability == UpdateAvailability.UpdateAvailable)
+        //     {
+        //         StartUpdate(appUpdateInfo);
+        //     }
+        // };
     }
 
     // --------------------------------------------------

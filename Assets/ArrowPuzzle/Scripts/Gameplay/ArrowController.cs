@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
-using MoreMountains.NiceVibrations;
+// using MoreMountains.NiceVibrations;
 
 using static ArrowPuzzle.GeneralDataManager;
 
@@ -90,8 +90,8 @@ namespace ArrowPuzzle
             EventSystem.current.RaycastAll(pointerEventData, results);
             Dictionary<RaycastResult, ArrowController> resultWithArrows = new();
 
-            if (SoundManager.IsVibrationOn)
-                MMVibrationManager.Haptic(HapticTypes.Selection, false, true, this);
+            // if (SoundManager.IsVibrationOn)
+            //     MMVibrationManager.Haptic(HapticTypes.Selection, false, true, this);
 
 
             foreach (RaycastResult result in results)

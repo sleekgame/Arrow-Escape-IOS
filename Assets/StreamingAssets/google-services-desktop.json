@@ -1,26 +1,29 @@
 {
   "project_info": {
     "project_number": "645616874170",
+    "firebase_url": "https://arrow-escape-master-ea47f-default-rtdb.firebaseio.com",
     "project_id": "arrow-escape-master-ea47f",
     "storage_bucket": "arrow-escape-master-ea47f.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:645616874170:android:6a4d3bb03f4a6440368883",
+        "mobilesdk_app_id": "1:645616874170:ios:315fe4e95bf3ed80368883",
         "android_client_info": {
           "package_name": "com.sleekgamestudio.arrowescapemaster"
         }
       },
-      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyD1i9d7RU5Jt1Rq442qblDrqQ7eAifmJ6A"
+          "current_key": "AIzaSyDLDaIkokdN7CQpHh5MCU9DmXhinUeAtmQ"
         }
       ],
       "services": {
+        "analytics_service": {
+          "status": 0
+        },
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "status": 1
         }
       }
     }

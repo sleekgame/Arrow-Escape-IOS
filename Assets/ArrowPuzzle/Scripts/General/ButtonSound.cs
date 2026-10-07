@@ -1,4 +1,4 @@
-﻿using MoreMountains.NiceVibrations;
+﻿// using MoreMountains.NiceVibrations;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -13,7 +13,7 @@ namespace ArrowPuzzle
             if (!SoundManager.IsVibrationOn)  return;
                
 
-            MMVibrationManager.Haptic(HapticTypes.Selection);
+            // MMVibrationManager.Haptic(HapticTypes.Selection);
         }
 
 

@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -6,31 +7,30 @@ using UnityEngine;
 #if UNITY_ANDROID
 using UnityEngine.Android;
 using Unity.Notifications.Android;
+#elif UNITY_IOS
+using Unity.Notifications.iOS;
 #endif
 
 /// <summary>
-/// ArrowGameNotificationManager
+/// ArrowGameNotificationManager  (Android + iOS)
 /// -----------------------------------------------------------------------------------
-/// - Android-only local notification system for the Arrow Game.
-/// - Checks + requests POST_NOTIFICATIONS runtime permission (Android 13 / API 33+).
+/// - Local notification system for the Arrow Game on Android AND iOS.
+/// - Android: requests POST_NOTIFICATIONS runtime permission (API 33+).
+/// - iOS: requests notification authorization (Alert / Badge / Sound) once.
 /// - Tracks the hour-of-day the user plays the most (play-time heat map via PlayerPrefs).
-/// - First time user ever opens the game -> schedules 3 notifications on Day 1,
-///   4 hours apart, skipping night hours.
-/// - Every time the app goes to background / quits -> schedules a FULL WEEK
-///   (7 days) of notifications, one per day, fired at the user's most-played
-///   hour of the day (never during night hours).
-/// - Title + Message are picked from a pool using a "shuffle-bag" so consecutive
-///   notifications never repeat the same text.
+/// - First ever launch -> schedules 3 notifications on Day 1, 4 hours apart, skipping night hours.
+/// - Every time the app goes to background / quits -> schedules a FULL WEEK (7 days)
+///   of notifications, one per day, at the user's most-played hour (never at night).
+/// - Title + Message are picked via a "shuffle-bag" so consecutive texts never repeat.
 /// -----------------------------------------------------------------------------------
-/// Attach this script to a persistent GameObject (e.g. "NotificationManager")
-/// in your very first scene. Call nothing else manually - it's all automatic.
+/// Attach to a persistent GameObject in your very first scene. Everything is automatic.
 /// -----------------------------------------------------------------------------------
 /// </summary>
 public class ArrowGameNotificationManager : MonoBehaviour
 {
     public static ArrowGameNotificationManager Instance { get; private set; }
 
-    [Header("Channel Settings")]
+    [Header("Channel Settings (Android only)")]
     [SerializeField] private string channelId = "arrow_game_channel";
     [SerializeField] private string channelName = "Arrow Game Reminders";
     [SerializeField] private string channelDescription = "Daily reminders to play Arrow Game";
@@ -47,15 +47,20 @@ public class ArrowGameNotificationManager : MonoBehaviour
     [Header("Weekly Settings")]
     [SerializeField] private int daysToSchedule = 7;
 
+    [Header("Play Time Tracking")]
+    [Tooltip("Records which hour of the day the user plays. Turn off only for testing.")]
+    [SerializeField] private bool trackPlayTime = true;
+
     // ---- PlayerPrefs Keys ----
     private const string PREF_FIRST_LAUNCH_DONE = "AG_FirstLaunchNotifDone";
+    private const string PREF_FIRST_LAUNCH_TICKS = "AG_FirstLaunchTicks";
     private const string PREF_HOUR_PLAYTIME_PREFIX = "AG_HourPlaytime_"; // + hour(0-23)
     private const string PREF_LAST_MSG_INDEX = "AG_LastUsedMsgIndex";
     private const string PREF_SHUFFLE_BAG = "AG_ShuffleBagRemaining"; // csv of remaining indices
 
     private DateTime sessionStartTime;
 
-    // ---- Message Pool (Title | Body) - add / edit as many as you like ----
+    // ---- Message Pool (Title | Body) ----
     private readonly (string title, string body)[] messagePool = new (string, string)[]
     {
         ("Don't Miss Your Mark!", "Come back to Arrow Game and beat your record! 🏹"),
@@ -70,6 +75,9 @@ public class ArrowGameNotificationManager : MonoBehaviour
         ("Beat Your Friends", "Get your name to the top of the Leaderboard! 🏆")
     };
 
+    // =========================================================================================
+    // UNITY LIFECYCLE
+    // =========================================================================================
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -80,94 +88,87 @@ public class ArrowGameNotificationManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
-#if UNITY_ANDROID
-        InitializeNotificationChannel();
-        RequestNotificationPermissionIfNeeded();
-#endif
         sessionStartTime = DateTime.Now;
+        StartCoroutine(InitRoutine());
+    }
+
+    private IEnumerator InitRoutine()
+    {
+        InitializePlatform();
+
+#if UNITY_ANDROID
+        RequestAndroidPermissionIfNeeded();
+#elif UNITY_IOS
+        // iOS permission prompt is async - wait for the user's answer before scheduling
+        yield return RequestIOSPermission();
+#endif
+
+        ClearDisplayedNotifications();
 
         // First ever launch -> schedule Day-1 notifications immediately
         if (PlayerPrefs.GetInt(PREF_FIRST_LAUNCH_DONE, 0) == 0)
         {
-#if UNITY_ANDROID
-            ScheduleFirstDayNotifications();
-#endif
+            PlayerPrefs.SetString(PREF_FIRST_LAUNCH_TICKS, DateTime.Now.Ticks.ToString());
             PlayerPrefs.SetInt(PREF_FIRST_LAUNCH_DONE, 1);
             PlayerPrefs.Save();
+
+            if (CanSchedule())
+                ScheduleFirstDayNotifications();
         }
+
+        yield break;
     }
 
     private void OnApplicationPause(bool pauseStatus)
     {
         if (pauseStatus)
         {
-            // App going to background -> record play time + reschedule week
-            // TrackSessionPlayTime();
-#if UNITY_ANDROID
-            ScheduleWeeklyNotifications();
-#endif
+            OnLeavingApp();
         }
         else
         {
-            // App resumed -> new session starts
+            // App resumed -> new session starts, clean up old notifications / badge
             sessionStartTime = DateTime.Now;
+            ClearDisplayedNotifications();
         }
     }
 
     private void OnApplicationQuit()
     {
-        // TrackSessionPlayTime();
+        OnLeavingApp();
+    }
+
+    /// <summary>Record play time, then rebuild the whole notification schedule.</summary>
+    private void OnLeavingApp()
+    {
+        if (trackPlayTime) TrackSessionPlayTime();
+
+        if (!CanSchedule()) return;
+
+        CancelAllScheduled();
+
+        // While still inside the first 24h, keep the Day-1 burst alive (re-anchored to "now"),
+        // otherwise the weekly reschedule would wipe it the moment the user backgrounds the app.
+        DateTime lastBurst = DateTime.MinValue;
+        if (IsInFirstDayWindow())
+            lastBurst = ScheduleFirstDayNotifications();
+
+        ScheduleWeeklyNotifications(lastBurst);
+    }
+
+    private bool IsInFirstDayWindow()
+    {
+        string ticks = PlayerPrefs.GetString(PREF_FIRST_LAUNCH_TICKS, "");
+        if (string.IsNullOrEmpty(ticks) || !long.TryParse(ticks, out long t)) return false;
+        return (DateTime.Now - new DateTime(t)).TotalHours < 24;
+    }
+
+    // =========================================================================================
+    // PLATFORM LAYER  (all Android / iOS specific code lives here)
+    // =========================================================================================
+    private void InitializePlatform()
+    {
 #if UNITY_ANDROID
-        ScheduleWeeklyNotifications();
-#endif
-    }
-
-    // =========================================================================================
-    // PERMISSION HANDLING (Android 13 / API 33+ needs runtime POST_NOTIFICATIONS permission)
-    // =========================================================================================
-#if UNITY_ANDROID
-    private void RequestNotificationPermissionIfNeeded()
-    {
-        if (!Permission.HasUserAuthorizedPermission("android.permission.POST_NOTIFICATIONS"))
-        {
-            var callbacks = new PermissionCallbacks();
-            callbacks.PermissionGranted += permission =>
-            {
-                Debug.Log("[ArrowGameNotification] Notification permission GRANTED.");
-            };
-            callbacks.PermissionDenied += permission =>
-            {
-                Debug.LogWarning("[ArrowGameNotification] Notification permission DENIED by user.");
-            };
-            callbacks.PermissionDeniedAndDontAskAgain += permission =>
-            {
-                Debug.LogWarning("[ArrowGameNotification] Permission denied permanently. " +
-                                 "User must enable it manually from device Settings.");
-            };
-            Permission.RequestUserPermission("android.permission.POST_NOTIFICATIONS", callbacks);
-        }
-        else
-        {
-            Debug.Log("[ArrowGameNotification] Notification permission already granted.");
-        }
-    }
-
-    /// <summary>Public helper - call from a Settings button if you want to re-check/ask again.</summary>
-    public bool IsNotificationPermissionGranted()
-    {
-        return Permission.HasUserAuthorizedPermission("android.permission.POST_NOTIFICATIONS");
-    }
-
-    public void RequestPermissionManually()
-    {
-        RequestNotificationPermissionIfNeeded();
-    }
-
-    // =========================================================================================
-    // CHANNEL SETUP
-    // =========================================================================================
-    private void InitializeNotificationChannel()
-    {
         AndroidNotificationCenter.Initialize();
 
         var channel = new AndroidNotificationChannel()
@@ -179,6 +180,156 @@ public class ArrowGameNotificationManager : MonoBehaviour
             EnableVibration = true
         };
         AndroidNotificationCenter.RegisterNotificationChannel(channel);
+#endif
+        // iOS needs no channel setup.
+    }
+
+    private bool CanSchedule()
+    {
+#if UNITY_IOS
+        return IsIOSAuthorized();
+#else
+        return true;
+#endif
+    }
+
+    private void CancelAllScheduled()
+    {
+#if UNITY_ANDROID
+        AndroidNotificationCenter.CancelAllScheduledNotifications();
+#elif UNITY_IOS
+        iOSNotificationCenter.RemoveAllScheduledNotifications();
+#endif
+    }
+
+    private void ClearDisplayedNotifications()
+    {
+#if UNITY_ANDROID
+        AndroidNotificationCenter.CancelAllDisplayedNotifications();
+#elif UNITY_IOS
+        iOSNotificationCenter.RemoveAllDeliveredNotifications();
+        iOSNotificationCenter.ApplicationBadge = 0;
+#endif
+    }
+
+    private void ScheduleNative(DateTime fireTime, string title, string body, string tag)
+    {
+#if UNITY_ANDROID
+        var notification = new AndroidNotification
+        {
+            Title = title,
+            Text = body,
+            FireTime = fireTime,
+            SmallIcon = "icon_small", // must exist under Project Settings > Mobile Notifications
+            LargeIcon = "icon_large", // optional, set up same place
+            ShouldAutoCancel = true
+        };
+        AndroidNotificationCenter.SendNotification(notification, channelId);
+#elif UNITY_IOS
+        var trigger = new iOSNotificationCalendarTrigger
+        {
+            Year = fireTime.Year,
+            Month = fireTime.Month,
+            Day = fireTime.Day,
+            Hour = fireTime.Hour,
+            Minute = fireTime.Minute,
+            Second = fireTime.Second,
+            UtcTime = false,   // fireTime is device-local time
+            Repeats = false
+        };
+
+        var notification = new iOSNotification
+        {
+            Identifier = "arrow_" + tag,
+            Title = title,
+            Body = body,
+            ThreadIdentifier = "arrow_game",
+            ShowInForeground = false,
+            Trigger = trigger
+        };
+        iOSNotificationCenter.ScheduleNotification(notification);
+#endif
+    }
+
+    // =========================================================================================
+    // PERMISSION HANDLING
+    // =========================================================================================
+#if UNITY_ANDROID
+    private void RequestAndroidPermissionIfNeeded()
+    {
+        // Android 13 / API 33+ needs runtime POST_NOTIFICATIONS permission
+        if (!Permission.HasUserAuthorizedPermission("android.permission.POST_NOTIFICATIONS"))
+        {
+            var callbacks = new PermissionCallbacks();
+            callbacks.PermissionGranted += permission =>
+                Debug.Log("[ArrowGameNotification] Notification permission GRANTED.");
+            callbacks.PermissionDenied += permission =>
+                Debug.LogWarning("[ArrowGameNotification] Notification permission DENIED by user.");
+            callbacks.PermissionDeniedAndDontAskAgain += permission =>
+                Debug.LogWarning("[ArrowGameNotification] Permission denied permanently. " +
+                                 "User must enable it manually from device Settings.");
+            Permission.RequestUserPermission("android.permission.POST_NOTIFICATIONS", callbacks);
+        }
+        else
+        {
+            Debug.Log("[ArrowGameNotification] Notification permission already granted.");
+        }
+    }
+#elif UNITY_IOS
+    private IEnumerator RequestIOSPermission()
+    {
+        var settings = iOSNotificationCenter.GetNotificationSettings();
+        if (settings.AuthorizationStatus != AuthorizationStatus.NotDetermined)
+            yield break; // already answered earlier (iOS only ever asks once)
+
+        var options = AuthorizationOption.Alert | AuthorizationOption.Badge | AuthorizationOption.Sound;
+        using (var request = new AuthorizationRequest(options, false))
+        {
+            while (!request.IsFinished)
+                yield return null;
+
+            Debug.Log($"[ArrowGameNotification] iOS permission granted: {request.Granted}, " +
+                      $"error: {request.Error}");
+        }
+    }
+
+    private bool IsIOSAuthorized()
+    {
+        var status = iOSNotificationCenter.GetNotificationSettings().AuthorizationStatus;
+        return status == AuthorizationStatus.Authorized
+            || status == AuthorizationStatus.Provisional
+            || status == AuthorizationStatus.Ephemeral;
+    }
+#endif
+
+    /// <summary>Public helper - call from a Settings screen to show the current state.</summary>
+    public bool IsNotificationPermissionGranted()
+    {
+#if UNITY_ANDROID
+        return Permission.HasUserAuthorizedPermission("android.permission.POST_NOTIFICATIONS");
+#elif UNITY_IOS
+        return IsIOSAuthorized();
+#else
+        return false;
+#endif
+    }
+
+    /// <summary>
+    /// Call from a Settings button. Android: asks again (unless permanently denied).
+    /// iOS: the system prompt only ever appears once, so if the user denied it
+    /// this opens the app's page in the iOS Settings app instead.
+    /// </summary>
+    public void RequestPermissionManually()
+    {
+#if UNITY_ANDROID
+        RequestAndroidPermissionIfNeeded();
+#elif UNITY_IOS
+        var status = iOSNotificationCenter.GetNotificationSettings().AuthorizationStatus;
+        if (status == AuthorizationStatus.NotDetermined)
+            StartCoroutine(RequestIOSPermission());
+        else if (status == AuthorizationStatus.Denied)
+            Application.OpenURL("app-settings:");
+#endif
     }
 
     // =========================================================================================
@@ -186,7 +337,8 @@ public class ArrowGameNotificationManager : MonoBehaviour
     // =========================================================================================
     private void TrackSessionPlayTime()
     {
-        TimeSpan sessionDuration = DateTime.Now - sessionStartTime;
+        DateTime now = DateTime.Now;
+        TimeSpan sessionDuration = now - sessionStartTime;
         if (sessionDuration.TotalSeconds < 1) return;
 
         int startHour = sessionStartTime.Hour;
@@ -194,12 +346,14 @@ public class ArrowGameNotificationManager : MonoBehaviour
         float existing = PlayerPrefs.GetFloat(key, 0f);
         PlayerPrefs.SetFloat(key, existing + (float)sessionDuration.TotalMinutes);
         PlayerPrefs.Save();
+
+        // prevents double counting when Pause and Quit both fire
+        sessionStartTime = now;
     }
 
     /// <summary>
-    /// Returns the hour (0-23) the user has historically played the most,
-    /// skipping night hours entirely. Falls back to fallbackEveningHour
-    /// if no data exists yet or all played hours happen to be night hours.
+    /// Returns the hour (0-23) the user has historically played the most, skipping night hours.
+    /// Falls back to fallbackEveningHour if no data exists or all played hours are night hours.
     /// </summary>
     private int GetMostPlayedHour()
     {
@@ -213,14 +367,12 @@ public class ArrowGameNotificationManager : MonoBehaviour
         if (hourScores.Count == 0)
             return fallbackEveningHour;
 
-        var sorted = hourScores.OrderByDescending(x => x.minutes);
-        foreach (var entry in sorted)
+        foreach (var entry in hourScores.OrderByDescending(x => x.minutes))
         {
             if (!IsNightHour(entry.hour))
                 return entry.hour;
         }
 
-        // every recorded hour happens to fall in night range -> use fallback
         return fallbackEveningHour;
     }
 
@@ -239,19 +391,12 @@ public class ArrowGameNotificationManager : MonoBehaviour
     private List<int> GetShuffleBag()
     {
         string csv = PlayerPrefs.GetString(PREF_SHUFFLE_BAG, "");
-        List<int> bag;
-        if (string.IsNullOrEmpty(csv))
-        {
-            bag = new List<int>();
-        }
-        else
-        {
-            bag = csv.Split(',').Where(s => s.Length > 0).Select(int.Parse).ToList();
-        }
+        List<int> bag = string.IsNullOrEmpty(csv)
+            ? new List<int>()
+            : csv.Split(',').Where(s => s.Length > 0).Select(int.Parse).ToList();
 
         if (bag.Count == 0)
         {
-            // refill bag with all indices except the very last used one (avoid repeat at wrap-around)
             int lastUsed = PlayerPrefs.GetInt(PREF_LAST_MSG_INDEX, -1);
             for (int i = 0; i < messagePool.Length; i++)
             {
@@ -261,7 +406,6 @@ public class ArrowGameNotificationManager : MonoBehaviour
             {
                 for (int i = 0; i < messagePool.Length; i++) bag.Add(i);
             }
-            // shuffle
             System.Random rng = new System.Random();
             bag = bag.OrderBy(x => rng.Next()).ToList();
         }
@@ -290,32 +434,30 @@ public class ArrowGameNotificationManager : MonoBehaviour
     // =========================================================================================
 
     /// <summary>
-    /// First ever app open -> 3 notifications, 4 hours apart, on Day 1 only.
-    /// Any notification that would land in night hours gets pushed to next
-    /// available daytime hour instead of being dropped.
+    /// 3 notifications, 4 hours apart. Any that would land in night hours are pushed to
+    /// the next daytime hour instead of being dropped. Returns the last fire time.
     /// </summary>
-    private void ScheduleFirstDayNotifications()
+    private DateTime ScheduleFirstDayNotifications()
     {
         DateTime cursor = DateTime.Now;
+        DateTime last = DateTime.MinValue;
 
         for (int i = 0; i < firstDayNotificationCount; i++)
         {
             cursor = cursor.AddHours(firstDayGapHours);
             DateTime fireTime = AdjustIfNightTime(cursor);
             SendScheduledNotification(fireTime, $"first_day_{i}");
+            last = fireTime;
         }
+        return last;
     }
 
     /// <summary>
-    /// Called every time the app is backgrounded/closed.
-    /// Cancels any previously scheduled (not-yet-fired) notifications and
-    /// re-schedules a fresh 7-day plan, one notification per day, fired at
-    /// the user's most-played hour (skipping night hours).
+    /// One notification per day for the next 7 days at the user's most-played hour.
+    /// Caller is responsible for cancelling previously scheduled notifications first.
     /// </summary>
-    private void ScheduleWeeklyNotifications()
+    private void ScheduleWeeklyNotifications(DateTime lastFirstDayFireTime)
     {
-        AndroidNotificationCenter.CancelAllScheduledNotifications();
-
         int bestHour = GetMostPlayedHour(); // already guaranteed non-night
         DateTime now = DateTime.Now;
 
@@ -326,19 +468,21 @@ public class ArrowGameNotificationManager : MonoBehaviour
                 targetDate.Year, targetDate.Month, targetDate.Day,
                 bestHour, 0, 0);
 
-            // safety check (should never trigger since bestHour is pre-filtered)
-            fireTime = AdjustIfNightTime(fireTime);
+            fireTime = AdjustIfNightTime(fireTime); // safety check
+
+            // don't stack right on top of a Day-1 notification
+            if (fireTime <= lastFirstDayFireTime.AddHours(firstDayGapHours)) continue;
 
             SendScheduledNotification(fireTime, $"week_day_{dayOffset}");
         }
 
-        Debug.Log($"[ArrowGameNotification] Scheduled {daysToSchedule} days of notifications " +
+        Debug.Log($"[ArrowGameNotification] Scheduled up to {daysToSchedule} days of notifications " +
                   $"at hour {bestHour}:00 (user's most active time).");
     }
 
     /// <summary>
-    /// If a given DateTime falls inside the night window, push it forward
-    /// to nightEndHour of the same day (or next day if already past that too).
+    /// If a DateTime falls inside the night window, push it forward to nightEndHour
+    /// of the same day (or the next day if that is already in the past).
     /// </summary>
     private DateTime AdjustIfNightTime(DateTime dt)
     {
@@ -351,30 +495,23 @@ public class ArrowGameNotificationManager : MonoBehaviour
 
     private void SendScheduledNotification(DateTime fireTime, string debugTag)
     {
+        if (fireTime <= DateTime.Now.AddSeconds(5)) return; // never schedule in the past
+
         var (title, body) = GetNextMessage();
-
-        var notification = new AndroidNotification
-        {
-            Title = title,
-            Text = body,
-            FireTime = fireTime,
-            SmallIcon = "icon_small", // must exist under Project Settings > Mobile Notifications
-            LargeIcon = "icon_large", // optional, set up same place
-            ShouldAutoCancel = true
-        };
-
-        AndroidNotificationCenter.SendNotification(notification, channelId);
+        ScheduleNative(fireTime, title, body, debugTag);
         Debug.Log($"[ArrowGameNotification] [{debugTag}] Scheduled '{title}' at {fireTime}");
     }
 
     // =========================================================================================
-    // OPTIONAL: call this to wipe everything (e.g. on logout / reset)
+    // OPTIONAL: wipe everything (e.g. when the user turns reminders off in Settings)
     // =========================================================================================
     public void CancelAllNotifications()
     {
 #if UNITY_ANDROID
         AndroidNotificationCenter.CancelAllNotifications();
+#elif UNITY_IOS
+        iOSNotificationCenter.RemoveAllScheduledNotifications();
+        iOSNotificationCenter.RemoveAllDeliveredNotifications();
 #endif
     }
-#endif
 }
