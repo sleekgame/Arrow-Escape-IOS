@@ -4,7 +4,7 @@
         "m_EditorHideFlags": 0,
         "m_Name": "",
         "m_EditorClassIdentifier": "Unity.Notifications::Unity.Notifications.NotificationSettingsManager",
-        "ToolbarIndex": 0,
+        "ToolbarIndex": 1,
         "m_iOSNotificationSettingsValues": {
             "m_Keys": [
                 "UnityNotificationRequestAuthorizationOnAppLaunch",
@@ -18,9 +18,9 @@
             ],
             "m_Values": [
                 "True",
-                "7",
+                "-1",
                 "True",
-                "False",
+                "True",
                 "-1",
                 "False",
                 "False",

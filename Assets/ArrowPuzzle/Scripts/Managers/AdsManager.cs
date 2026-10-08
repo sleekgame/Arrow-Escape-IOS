@@ -1,6 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
 using GoogleMobileAds.Api;
 #endif
 using static ArrowPuzzle.GeneralDataManager;
@@ -35,7 +35,7 @@ namespace ArrowPuzzle
             _interstitialID = string.Empty,
             _splashInterstitialID = string.Empty,
             appOpenId;
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID // || UNITY_IOS
         internal BannerView _normalBanner = null;
         private InterstitialAd _interstitialAd;
         private RewardedAd _rewardAd;
@@ -99,7 +99,7 @@ namespace ArrowPuzzle
         appOpenId = "unexpected_platform";
 #endif
 
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
 Debug.Log("Admob Initialize");
             MobileAds.SetiOSAppPauseOnBackground(true);
             MobileAds.Initialize(_ => { Debug.Log("Admob Initialized"); });
@@ -131,7 +131,7 @@ Debug.Log("Admob Initialize");
         internal void RequestAndLoadInterstitialAd(bool isSplash = false)
         {
             if (PurchaseAdsRemove || !CanShowInterstitialAndBannerAds()) return;
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
             if (_interstitialAd != null && _interstitialAd.CanShowAd()) return;
 
             _isRequestSend = true;
@@ -191,7 +191,7 @@ Debug.Log("Admob Initialize");
                 return;
             }
 
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
             if (GameManager.activeScreen != GameManager.Screens.Launch) CanShowAppOpen = false;
 
             if (_interstitialAd == null || !_interstitialAd.CanShowAd())
@@ -215,7 +215,7 @@ Debug.Log("Admob Initialize");
         #region Banner Ad
         internal static bool IsBannerAdAvailable;
         private bool isBannerLoadedOnce = false;
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
         private static bool isBannerRequestPending { get { return AdsManager.Inst._normalBanner != null; } }
 #endif
         internal void RequestBannerAd()
@@ -226,7 +226,7 @@ Debug.Log("Admob Initialize");
                 return;
             }
 
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID   //|| UNITY_IOS
             if (isBannerRequestPending)
                 return;
             IsBannerAdAvailable = false;
@@ -244,7 +244,7 @@ Debug.Log("Admob Initialize");
         private void OnNormalBannerFailLoad()
         {
             Debug.Log("Banner Ad Failed to Load");
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
             if (!isBannerLoadedOnce)
             {
                 _normalBanner?.Destroy();
@@ -262,7 +262,7 @@ Debug.Log("Admob Initialize");
 
         private void DestroyBannerAd()
         {
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
             _normalBanner?.Destroy();
             _normalBanner = null;
             IsBannerAdAvailable = false;
@@ -278,7 +278,7 @@ Debug.Log("Admob Initialize");
         {
             _rewardAdCallBack = null;
             _rewardAdCallBack = callBack;
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
             GameManager.Inst.adLoaderPanel.SetActive(true);
 
             if (_rewardAd != null && _rewardAd.CanShowAd())
@@ -337,7 +337,7 @@ Debug.Log("Admob Initialize");
 
         private void ShowRewardedAd()
         {
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
             if (_rewardAd != null && _rewardAd.CanShowAd())
             {
                 CanShowAppOpen = false;
@@ -360,7 +360,7 @@ Debug.Log("Admob Initialize");
         #endregion
 
         #region General Methods
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
         private AdRequest CreateAdRequest() => new();
 
         private void OnApplicationQuit()
@@ -373,7 +373,7 @@ Debug.Log("Admob Initialize");
         internal void RemoveAdsApply()
         {
             DestroyBannerAd();
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
             _interstitialAd?.Destroy();
             appOpenAd?.Destroy();
 #endif
@@ -412,7 +412,7 @@ Debug.Log("Admob Initialize");
         {
             if (PurchaseAdsRemove)
                 return;
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
             CanShowAppOpen = true;
             if (appOpenAd != null && appOpenAd.CanShowAd()) return;
 
@@ -435,7 +435,7 @@ Debug.Log("Admob Initialize");
 #endif
         }
 
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID//|| UNITY_IOS
         private void OnAppOpenAdLoad()
         {
             if (GameManager.Inst.appOpenAdLoader.activeSelf && GameManager.activeScreen != GameManager.Screens.Launch)
@@ -470,7 +470,7 @@ Debug.Log("Admob Initialize");
         {
             if (PurchaseAdsRemove) return;
 
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
             if (!CanShowAppOpen)
             {
                 CanShowAppOpen = true;

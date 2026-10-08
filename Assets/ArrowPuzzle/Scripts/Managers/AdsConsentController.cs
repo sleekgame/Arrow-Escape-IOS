@@ -1,5 +1,5 @@
 using System;
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
 using GoogleMobileAds.Ump.Api;
 #endif
 
@@ -7,7 +7,7 @@ namespace ArrowPuzzle
 {
     public class AdsConsentController
     {
-#if UNITY_ANDROID || UNITY_IOS
+#if UNITY_ANDROID //|| UNITY_IOS
         public static bool CanRequestAds => ConsentInformation.CanRequestAds();
 
         public static void GatherConsent(Action<string> onComplete)

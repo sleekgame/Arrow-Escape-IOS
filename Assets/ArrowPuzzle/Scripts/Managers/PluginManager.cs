@@ -1,7 +1,7 @@
 using System.Collections;
 using UnityEngine;
 // using Google.Play.AppUpdate;
-using Facebook.Unity;
+// using Facebook.Unity;
 using Firebase.Analytics;
 using Firebase.Crashlytics;
 using Firebase.Messaging;
@@ -50,20 +50,20 @@ public class PluginManager : MonoBehaviour
 
     private IEnumerator InitializeFacebook()
     {
-        if (FB.IsInitialized)
-        {
-            FB.ActivateApp();
-            FB.Mobile.SetAutoLogAppEventsEnabled(true);
-            FB.Mobile.SetAdvertiserIDCollectionEnabled(true);
-            yield break;
-        }
+        // if (FB.IsInitialized)
+        // {
+        //     FB.ActivateApp();
+        //     FB.Mobile.SetAutoLogAppEventsEnabled(true);
+        //     FB.Mobile.SetAdvertiserIDCollectionEnabled(true);
+        //     yield break;
+        // }
 
         bool initializationComplete = false;
-        FB.Init(() =>
-        {
-            initializationComplete = true;
-            OnInitComplete();
-        });
+        // FB.Init(() =>
+        // {
+        //     initializationComplete = true;
+        //     OnInitComplete();
+        // });
 
         float timeout = Time.realtimeSinceStartup + 10f;
         while (!initializationComplete && Time.realtimeSinceStartup < timeout)
@@ -99,13 +99,13 @@ public class PluginManager : MonoBehaviour
 
     void OnInitComplete()
     {
-        if (FB.IsInitialized)
-        {
-            FB.ActivateApp();
-            Debug.Log("Facebook SDK Initialized");
-            FB.Mobile.SetAutoLogAppEventsEnabled(true);
-            FB.Mobile.SetAdvertiserIDCollectionEnabled(true);
-        }
+        // if (FB.IsInitialized)
+        // {
+        //     FB.ActivateApp();
+        //     Debug.Log("Facebook SDK Initialized");
+        //     FB.Mobile.SetAutoLogAppEventsEnabled(true);
+        //     FB.Mobile.SetAdvertiserIDCollectionEnabled(true);
+        // }
     }
 
     // void StartUpdate(AppUpdateInfo info)
@@ -244,22 +244,22 @@ public class DialogClickListener : AndroidJavaProxy
         if (!pauseStatus)
         {
             //app resume
-            if (FB.IsInitialized)
-            {
-                FB.ActivateApp();
-                FB.Mobile.SetAutoLogAppEventsEnabled(true);
-                FB.Mobile.SetAdvertiserIDCollectionEnabled(true);
-            }
-            else
-            {
-                //Handle FB.Init
-                FB.Init(() =>
-                {
-                    FB.ActivateApp();
-                    FB.Mobile.SetAutoLogAppEventsEnabled(true);
-                    FB.Mobile.SetAdvertiserIDCollectionEnabled(true);
-                });
-            }
+            // if (FB.IsInitialized)
+            // {
+            //     FB.ActivateApp();
+            //     FB.Mobile.SetAutoLogAppEventsEnabled(true);
+            //     FB.Mobile.SetAdvertiserIDCollectionEnabled(true);
+            // }
+            // else
+            // {
+            //     //Handle FB.Init
+            //     FB.Init(() =>
+            //     {
+            //         FB.ActivateApp();
+            //         FB.Mobile.SetAutoLogAppEventsEnabled(true);
+            //         FB.Mobile.SetAdvertiserIDCollectionEnabled(true);
+            //     });
+            // }
         }
     }
 }

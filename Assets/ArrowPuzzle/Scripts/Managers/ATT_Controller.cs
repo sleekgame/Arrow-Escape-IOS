@@ -14,7 +14,7 @@ namespace ArrowPuzzle
         private IEnumerator Start()
         {
             yield return new WaitForEndOfFrame();
-            AdsConsentController.GatherConsent(s => { StartCoroutine(OnLoadComplete(s)); });
+            // AdsConsentController.GatherConsent(s => { StartCoroutine(OnLoadComplete(s)); });
         }
 
         private IEnumerator OnLoadComplete(string s)
@@ -26,7 +26,7 @@ namespace ArrowPuzzle
                 //reason:=> s
             }
 
-            if (AdsConsentController.CanRequestAds)
+            // if (AdsConsentController.CanRequestAds)
             {
                 //consent granted, show ads
             }
