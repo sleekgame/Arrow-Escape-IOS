@@ -15,45 +15,14 @@ namespace ArrowPuzzle
         [SerializeField] private Image musicToggleImg, soundToggleImg, vibrateToggleImg;
 
         [SerializeField] private List<RectTransform> itemRects = new List<RectTransform>();
-
-        [SerializeField] TMPro.TextMeshProUGUI versionText;
-
         #endregion
 
         #region Start & Awake
 
-        private int GetAndroidVersionCode()
-        {
-#if UNITY_ANDROID && !UNITY_EDITOR
 
-        using (AndroidJavaClass unityPlayer =
-               new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-        using (AndroidJavaObject activity =
-               unityPlayer.GetStatic<AndroidJavaObject>("currentActivity"))
-        using (AndroidJavaObject packageManager =
-               activity.Call<AndroidJavaObject>("getPackageManager"))
-        using (AndroidJavaObject packageInfo =
-               packageManager.Call<AndroidJavaObject>(
-                   "getPackageInfo",
-                   activity.Call<string>("getPackageName"),
-                   0))
-        {
-            return packageInfo.Get<int>("versionCode");
-        }
-
-#else
-            return 0;
-#endif
-        }
 
         private void Awake()
         {
-#if UNITY_ANDROID && !UNITY_EDITOR
-            int versionCode = GetAndroidVersionCode();
-            versionText.text = "V." + Application.version+ "." + versionCode;
-#endif
-
-
             musicToggleImg.sprite = IsMusicOn ? toggleOn : toggleOff;
             soundToggleImg.sprite = IsSoundOn ? toggleOn : toggleOff;
             vibrateToggleImg.sprite = IsVibrationOn ? toggleOn : toggleOff;
