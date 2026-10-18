@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: pushNotificationsSettings
   m_EditorClassIdentifier: Unity.Services.PushNotifications::Unity.Services.PushNotifications.PushNotificationSettings
   firebaseWebApiKey: 
-  firebaseProjectNumber: 
-  firebaseAppID: 
-  firebaseProjectID: 
+  firebaseProjectNumber: 645616874170
+  firebaseAppID: '1:645616874170:ios:a7550141dc1ed37d368883 '
+  firebaseProjectID: 'arrow-escape-master-ea47f '

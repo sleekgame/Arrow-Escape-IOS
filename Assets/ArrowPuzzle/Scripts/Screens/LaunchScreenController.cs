@@ -28,6 +28,8 @@ namespace ArrowPuzzle
             launchCanvas.DOFade(0, 0.5f).OnComplete(() =>
             {
                 GameManager.Inst.Show_Screen(GameManager.Screens.Home);
+            Application.targetFrameRate = 90;
+
                 AdsManager.Inst.RequestBannerAd();
                 AdsManager.Inst.LoadAppOpenAd();
             });

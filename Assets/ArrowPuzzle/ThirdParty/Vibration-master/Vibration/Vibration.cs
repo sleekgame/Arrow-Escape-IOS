@@ -90,7 +90,7 @@ public static class Vibration
 
     public static void VibrateIOS(NotificationFeedbackStyle style)
     {
-#if UNITY_IOS
+#if UNITY_IOS && !UNITY_EDITOR
         _notificationOccurred(style.ToString());
 #endif
     }
@@ -98,7 +98,7 @@ public static class Vibration
     public static void VibrateIOS_SelectionChanged()
     
     {
-#if UNITY_IOS
+#if UNITY_IOS && !UNITY_EDITOR
         _selectionChanged();
 #endif
     }    

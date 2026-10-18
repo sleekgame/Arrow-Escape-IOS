@@ -229,8 +229,8 @@ namespace ArrowPuzzle
             else
             {
                 hintPriceText.text = hintPrice.ToString();
-                hintPriceText.transform.parent.gameObject.SetActive(coins >= hintPrice);
-                hintAdOb.SetActive(coins < hintPrice);
+                // hintPriceText.transform.parent.gameObject.SetActive(coins >= hintPrice);
+                // hintAdOb.SetActive(coins < hintPrice);
             }
 
             bool hammerLocked = level < hammerUnlockLevel;
@@ -245,8 +245,8 @@ namespace ArrowPuzzle
             else
             {
                 hammerPriceText.text = hammerPrice.ToString();
-                hammerPriceText.transform.parent.gameObject.SetActive(coins >= hammerPrice);
-                hammerAdOb.SetActive(coins < hammerPrice);
+                // hammerPriceText.transform.parent.gameObject.SetActive(coins >= hammerPrice);
+                // hammerAdOb.SetActive(coins < hammerPrice);
             }
 
             bool magicWandLocked = level < magicWandUnlockLevel;
@@ -261,8 +261,8 @@ namespace ArrowPuzzle
             else
             {
                 magicWandPriceText.text = magicWandPrice.ToString();
-                magicWandPriceText.transform.parent.gameObject.SetActive(coins >= magicWandPrice);
-                magicWandAdOb.SetActive(coins < magicWandPrice);
+                // magicWandPriceText.transform.parent.gameObject.SetActive(coins >= magicWandPrice);
+                // magicWandAdOb.SetActive(coins < magicWandPrice);
             }
 
             bool gridLocked = level < gridUnlockLevel;
@@ -278,7 +278,7 @@ namespace ArrowPuzzle
             }
             else if (isGridUsed)
             {
-                gridPriceText.transform.parent.gameObject.SetActive(false);
+                // gridPriceText.transform.parent.gameObject.SetActive(false);
                 gridAdOb.SetActive(false);
                 gridIconRT.anchoredPosition = Vector2.zero;
                 gridEyeImg.transform.parent.gameObject.SetActive(true);
@@ -286,8 +286,9 @@ namespace ArrowPuzzle
             else
             {
                 gridPriceText.text = gridPrice.ToString();
-                gridPriceText.transform.parent.gameObject.SetActive(coins >= gridPrice);
-                gridAdOb.SetActive(coins < gridPrice);
+                // gridPriceText.transform.parent.gameObject.SetActive(coins >= gridPrice);
+                // gridAdOb.SetActive(coins < gridPrice);
+
                 gridIconRT.anchoredPosition = new Vector2(0, 8);
                 gridEyeImg.transform.parent.gameObject.SetActive(false);
             }

@@ -16,20 +16,6 @@ namespace ArrowPuzzle
 
         #region Variables
 
-        private string 
-           _androidBannerID = "",
-           _androidRewardVideoID = "",
-           _androidInterstitialID = "",
-           _splashAndroidInterstitialID = "",
-            androidAppOpenID = "";
-
-        private string
-            _iosBannerID = "",
-            _iosRewardVideoID = "",
-            _iosInterstitialID = "",
-            _splashIOSInterstitialID = "",
-            iosAppOpenID = "";
-
         private string _bannerID = string.Empty,
             _rewardVideoID = string.Empty,
             _interstitialID = string.Empty,
@@ -49,61 +35,25 @@ namespace ArrowPuzzle
         {
             Debug.Log("AdsManager Awake");
             Inst = this;
-            Application.targetFrameRate = 120;
             Application.runInBackground = false;
 
             if (useTestId)
             {
-#if UNITY_ANDROID
-                //_androidAppID = "ca-app-pub-3940256099942544~3347511713";
-                _androidBannerID = "ca-app-pub-3940256099942544/6300978111";
-                _androidRewardVideoID = "ca-app-pub-3940256099942544/5224354917";
-                _androidInterstitialID = "ca-app-pub-3940256099942544/1033173712";
-                _splashAndroidInterstitialID = _androidInterstitialID;
-                androidAppOpenID = "ca-app-pub-3940256099942544/9257395921";
-#elif UNITY_IPHONE
-            //_iosAppID = "ca-app-pub-3940256099942544~1458002511";
-            _iosBannerID = "ca-app-pub-3940256099942544/2934735716";
-            _iosRewardVideoID = "ca-app-pub-3940256099942544/1712485313";
-            _iosInterstitialID = "ca-app-pub-3940256099942544/4411468910";
-            _splashIOSInterstitialID = _iosInterstitialID;
-            iosAppOpenID = "ca-app-pub-3940256099942544/5575463023";
-#endif
+
+            // = "ca-app-pub-3940256099942544~1458002511";
+            _bannerID = "ca-app-pub-3940256099942544/2934735716";
+            _rewardVideoID = "ca-app-pub-3940256099942544/1712485313";
+            _interstitialID = "ca-app-pub-3940256099942544/4411468910";
+            appOpenId = "ca-app-pub-3940256099942544/5575463023";
             }
             else
             {
-                _androidBannerID = "ca-app-pub-1570859923670870/6456821034";
-                _androidRewardVideoID = "ca-app-pub-1570859923670870/7255310070";
-                _androidInterstitialID = "ca-app-pub-1570859923670870/9881473419";
-                _splashAndroidInterstitialID = "ca-app-pub-1570859923670870/9881473419";
-                androidAppOpenID = "ca-app-pub-1570859923670870/1316587687";    
+                _bannerID = "ca-app-pub-1570859923670870/6456821034";
+                _rewardVideoID = "ca-app-pub-1570859923670870/7255310070";
+                _interstitialID = "ca-app-pub-1570859923670870/9881473419";
+                appOpenId = "ca-app-pub-1570859923670870/1316587687";    
             }
 
-#if UNITY_ANDROID
-            _bannerID = _androidBannerID;
-            _interstitialID = _androidInterstitialID;
-            _rewardVideoID = _androidRewardVideoID;
-            _splashInterstitialID = _splashAndroidInterstitialID;
-            appOpenId = androidAppOpenID;
-
-#elif UNITY_IPHONE
-        _bannerID = _iosBannerID;
-        _interstitialID = _iosInterstitialID;
-        _rewardVideoID = _iosRewardVideoID;
-        _splashInterstitialID = _splashIOSInterstitialID;
-        appOpenId = iosAppOpenID;
-#else
-        _bannerID = "unexpected_platform";
-        _rewardVideoID = "unexpected_platform";
-        _interstitialID = "unexpected_platform";
-        appOpenId = "unexpected_platform";
-#endif
-
-#if UNITY_ANDROID //|| UNITY_IOS
-Debug.Log("Admob Initialize");
-            MobileAds.SetiOSAppPauseOnBackground(true);
-            MobileAds.Initialize(_ => { Debug.Log("Admob Initialized"); });
-#endif
         }
 
         private IEnumerator Start()

@@ -2727,6 +2727,7 @@ GameObject:
   - component: {fileID: 305969708}
   - component: {fileID: 305969707}
   - component: {fileID: 305969706}
+  - component: {fileID: 305969710}
   m_Layer: 5
   m_Name: RemoveAdsBtn
   m_TagString: Untagged
@@ -2861,6 +2862,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 305969704}
   m_CullTransparentMesh: 1
+--- !u!225 &305969710
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 305969704}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &308710058
 GameObject:
   m_ObjectHideFlags: 0
@@ -3278,6 +3291,7 @@ GameObject:
   - component: {fileID: 360074361}
   - component: {fileID: 360074360}
   - component: {fileID: 360074362}
+  - component: {fileID: 360074363}
   m_Layer: 5
   m_Name: CoinOb
   m_TagString: Untagged
@@ -3370,6 +3384,18 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!225 &360074363
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360074358}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!224 &373981636 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1928617495013991265, guid: 06146f9faf46f474ebeb7908c02d7a64, type: 3}
@@ -4327,7 +4353,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 0
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 1, g: 1, b: 1, a: 1}
@@ -4347,7 +4373,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 488323759}
   m_OnClick:
     m_PersistentCalls:
@@ -5570,47 +5596,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PluginManager
   enableAnalyticsLog: 1
---- !u!21 &670747133
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: Sprites/Default
-  m_Shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _AlphaTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - PixelSnap: 0
-    - _EnableExternalAlpha: 0
-    m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Flip: {r: 1, g: 1, b: 1, a: 1}
-    - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &670883330
 GameObject:
   m_ObjectHideFlags: 0
@@ -7083,6 +7068,47 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateZ
   speed: 400
+--- !u!21 &840838650
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 2DxFX/Standard/CompressionFX
+  m_Shader: {fileID: 4800000, guid: c320d96f66882c04d9dbd4bbd276ff0b, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Alpha: 0
+    - _ColorMask: 15
+    - _Distortion: 25
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &842232244
 GameObject:
   m_ObjectHideFlags: 0
@@ -7133,7 +7159,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 670747133}
+  m_Material: {fileID: 976620501}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -7471,6 +7497,7 @@ MonoBehaviour:
   firstDayNotificationCount: 3
   firstDayGapHours: 4
   daysToSchedule: 7
+  trackPlayTime: 1
 --- !u!1 &945240041
 GameObject:
   m_ObjectHideFlags: 0
@@ -7838,7 +7865,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 1128882341}
+  m_Material: {fileID: 840838650}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -7882,6 +7909,47 @@ MonoBehaviour:
   Parasite: 25
   ShaderChange: 0
   ActiveUpdate: 1
+--- !u!21 &976620501
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sprites/Default
+  m_Shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AlphaTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - PixelSnap: 0
+    - _EnableExternalAlpha: 0
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Flip: {r: 1, g: 1, b: 1, a: 1}
+    - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &987009791
 GameObject:
   m_ObjectHideFlags: 0
@@ -7894,6 +7962,7 @@ GameObject:
   - component: {fileID: 987009794}
   - component: {fileID: 987009793}
   - component: {fileID: 987009795}
+  - component: {fileID: 987009796}
   m_Layer: 5
   m_Name: Lock
   m_TagString: Untagged
@@ -7973,6 +8042,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArrowGame.UIThemeImage
   dayImage: {fileID: 21300000, guid: 0e9e12adf30785c4d859d498157c3dee, type: 3}
   nightImage: {fileID: 21300000, guid: b215169a44f6d43c1895fb1c850cd7c5, type: 3}
+--- !u!225 &987009796
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 987009791}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &1027192880
 GameObject:
   m_ObjectHideFlags: 0
@@ -13779,47 +13860,6 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
---- !u!21 &1128882341
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 2DxFX/Standard/CompressionFX
-  m_Shader: {fileID: 4800000, guid: c320d96f66882c04d9dbd4bbd276ff0b, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _Alpha: 0
-    - _ColorMask: 15
-    - _Distortion: 25
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!224 &1131354037 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1928617495013991265, guid: 06146f9faf46f474ebeb7908c02d7a64, type: 3}
@@ -14437,6 +14477,7 @@ GameObject:
   - component: {fileID: 1258178439}
   - component: {fileID: 1258178438}
   - component: {fileID: 1258178440}
+  - component: {fileID: 1258178441}
   m_Layer: 5
   m_Name: CoinOb
   m_TagString: Untagged
@@ -14529,6 +14570,18 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!225 &1258178441
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1258178436}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &1266749294
 GameObject:
   m_ObjectHideFlags: 0
@@ -16967,6 +17020,7 @@ GameObject:
   - component: {fileID: 1581564700}
   - component: {fileID: 1581564699}
   - component: {fileID: 1581564701}
+  - component: {fileID: 1581564702}
   m_Layer: 5
   m_Name: CoinOb
   m_TagString: Untagged
@@ -17059,6 +17113,18 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!225 &1581564702
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1581564697}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &1598787824
 GameObject:
   m_ObjectHideFlags: 0
@@ -18956,6 +19022,7 @@ GameObject:
   - component: {fileID: 1857010181}
   - component: {fileID: 1857010180}
   - component: {fileID: 1857010182}
+  - component: {fileID: 1857010183}
   m_Layer: 5
   m_Name: Lock
   m_TagString: Untagged
@@ -19035,6 +19102,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArrowGame.UIThemeImage
   dayImage: {fileID: 21300000, guid: a2bd92b56ef4c1242b9d883401f0dffc, type: 3}
   nightImage: {fileID: 21300000, guid: a79f2e706b6274adfae894bcce3bf38a, type: 3}
+--- !u!225 &1857010183
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1857010178}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &1876916924
 GameObject:
   m_ObjectHideFlags: 0
@@ -19502,6 +19581,7 @@ GameObject:
   - component: {fileID: 1923273428}
   - component: {fileID: 1923273427}
   - component: {fileID: 1923273429}
+  - component: {fileID: 1923273430}
   m_Layer: 5
   m_Name: Lock
   m_TagString: Untagged
@@ -19581,6 +19661,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArrowGame.UIThemeImage
   dayImage: {fileID: 21300000, guid: dd545cd4dac48194ea7525aaa71a1a4c, type: 3}
   nightImage: {fileID: 21300000, guid: 2d2151ee79d824130a1b9dffe6bb9257, type: 3}
+--- !u!225 &1923273430
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1923273425}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &1935005594
 GameObject:
   m_ObjectHideFlags: 0
@@ -19592,6 +19684,7 @@ GameObject:
   - component: {fileID: 1935005595}
   - component: {fileID: 1935005597}
   - component: {fileID: 1935005596}
+  - component: {fileID: 1935005598}
   m_Layer: 5
   m_Name: freebg
   m_TagString: Untagged
@@ -19657,6 +19750,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1935005594}
   m_CullTransparentMesh: 1
+--- !u!225 &1935005598
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935005594}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &1940680692
 GameObject:
   m_ObjectHideFlags: 0
@@ -20703,6 +20808,7 @@ GameObject:
   - component: {fileID: 2047748472}
   - component: {fileID: 2047748471}
   - component: {fileID: 2047748473}
+  - component: {fileID: 2047748474}
   m_Layer: 5
   m_Name: Lock
   m_TagString: Untagged
@@ -20782,6 +20888,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArrowGame.UIThemeImage
   dayImage: {fileID: 21300000, guid: 5b145642c2add15418353bb7927055a4, type: 3}
   nightImage: {fileID: 21300000, guid: ddc5371c123e04ee6a8eefd47164570d, type: 3}
+--- !u!225 &2047748474
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2047748469}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &2065481295
 GameObject:
   m_ObjectHideFlags: 0
@@ -23878,6 +23996,7 @@ GameObject:
   - component: {fileID: 1092147633422663035}
   - component: {fileID: 6253643977401492879}
   - component: {fileID: 7803859357109333222}
+  - component: {fileID: 7803859357109333223}
   m_Layer: 5
   m_Name: CoinOb
   m_TagString: Untagged
@@ -25131,6 +25250,18 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!225 &7803859357109333223
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4985304370006213558}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!224 &7888502821001994308
 RectTransform:
   m_ObjectHideFlags: 0
